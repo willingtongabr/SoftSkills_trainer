@@ -1,0 +1,271 @@
+CAMERA pos=(0,30,1,35,-0,10) fwd=(-1,00,0,00,0,00) fov=60 near=0,05
+  pai=PontoDeSpawnCamara pos=(0,30,1,35,-0,10) rot=(0,00,270,00,0,00)
+
+RENDER ambient=Skybox sky=RGBA(0.212, 0.227, 0.259, 1.000) int=1 skybox=Default-Skybox fog=False
+LIGHTMAPS=1
+
+LUZES
+  Ambiente/Point Light tipo=Point modo=Baked int=1 cor=RGBA(1.000, 1.000, 1.000, 1.000) range=10 sombras=None ativo=True pos=(-0,15,2,98,-2,51)
+  Ambiente/Point Light (1) tipo=Point modo=Baked int=1 cor=RGBA(1.000, 1.000, 1.000, 1.000) range=10 sombras=None ativo=True pos=(-0,15,2,98,-0,09)
+  Ambiente/Point Light (2) tipo=Point modo=Baked int=1 cor=RGBA(1.000, 1.000, 1.000, 1.000) range=10 sombras=None ativo=True pos=(-0,15,2,98,2,82)
+
+VOLUMES
+  Global Volume global=True ativo=True perfil=SampleSceneProfile
+     - Tonemapping active=True
+     - Bloom active=False
+     - MotionBlur active=False
+     - Vignette active=False
+
+OBJETOS (renderers ativos fora do Canvas)
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book7 centro=(-0,82,2,08,-3,23) tam=(0,02,0,22,0,15) dist=3,31 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book38 centro=(0,22,1,10,-3,22) tam=(0,03,0,22,0,15) dist=3,05 mats=(Mat)GradientGrey,(Mat)GradientOrange
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (2) centro=(-1,88,-0,04,0,55) tam=(2,50,0,10,1,25) dist=1,63 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (4) centro=(-1,88,-0,04,-1,94) tam=(2,50,0,10,1,25) dist=2,04 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book9 centro=(-0,57,1,14,-3,19) tam=(0,04,0,29,0,20) dist=3,11 mats=(Mat)GradientGrey,(Mat)GradientBrown
+  [VE] Ambiente/(Prb)LoungeChair (1)/loungeChair centro=(-2,54,0,40,-3,09) tam=(1,13,0,81,1,13) dist=3,37 mats=(Mat)GradientBlue,(Mat)GradientDarkBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book2 centro=(-0,71,1,11,-3,21) tam=(0,05,0,23,0,16) dist=3,19 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book6 centro=(-0,84,2,09,-3,22) tam=(0,02,0,25,0,17) dist=3,30 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book22 centro=(-0,07,1,11,-3,21) tam=(0,05,0,23,0,16) dist=3,05 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)Clock/clock/clock_minute centro=(-3,11,2,42,-2,28) tam=(0,00,0,21,0,02) dist=4,15 mats=(Mat)GradientBlack
+  [VE] Ambiente/(Prb)PC/PC/PC_keyboard centro=(-0,98,0,94,0,73) tam=(0,18,0,01,0,31) dist=1,43 mats=(Mat)GradientGrey
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book10 centro=(-0,55,1,11,-3,21) tam=(0,04,0,24,0,17) dist=3,14 mats=(Mat)GradientGrey,(Mat)GradientOrange
+  [VE] Ambiente/(Prb)Plant2/plant2 (1) centro=(-2,36,0,71,2,51) tam=(0,81,1,09,0,82) dist=3,16 mats=(Mat)GradientDarkGreen,(Mat)GradientBrown,(Mat)GradientDarkBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (19) centro=(0,61,3,02,1,80) tam=(2,50,0,10,1,25) dist=2,06 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book13 centro=(-0,44,1,12,-3,20) tam=(0,05,0,26,0,18) dist=3,10 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book8 centro=(-1,04,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,33 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book5 centro=(-0,91,2,09,-3,22) tam=(0,02,0,25,0,18) dist=3,31 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (11) centro=(0,61,-0,04,-0,70) tam=(2,50,0,10,1,25) dist=1,34 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/(Prb)PlantBox (1)/plantBox centro=(-3,44,0,74,0,19) tam=(0,38,0,49,1,02) dist=3,57 mats=(Mat)GradientGreen,(Mat)GradientDarkGrey,(Mat)GradientBrown
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (18) centro=(-1,88,3,02,1,80) tam=(2,50,0,10,1,25) dist=2,26 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/(Prb)DocumentHolder (2)/documentHolder centro=(-1,29,1,15,-1,73) tam=(0,40,0,09,0,30) dist=2,03 mats=(Mat)GradientBlue
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book13 centro=(0,94,0,58,-3,22) tam=(0,01,0,13,0,09) dist=3,21 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book7 centro=(-1,26,2,08,-3,23) tam=(0,02,0,22,0,15) dist=3,48 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book21 centro=(0,04,1,14,-3,19) tam=(0,05,0,30,0,21) dist=3,00 mats=(Mat)GradientGrey,(Mat)GradientOrange
+  [VE] Ambiente/Sala_PlacaEmpresa/Fundo centro=(-3,09,2,42,0,02) tam=(0,02,0,36,1,50) dist=3,50 mats=Placa_Fundo
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book29 centro=(0,08,1,10,-3,22) tam=(0,04,0,22,0,15) dist=3,05 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book7 centro=(-1,14,2,08,-3,23) tam=(0,02,0,22,0,15) dist=3,43 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (23) centro=(0,61,3,02,-0,70) tam=(2,50,0,10,1,25) dist=1,62 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/Sala_Bebedouro/waterDispenser centro=(-2,86,0,79,-1,95) tam=(0,45,1,58,0,40) dist=3,37 mats=(Mat)GradientGrey,(Mat)GradientBlue,(Mat)GradientBlack,(Mat)GradientRed,(Mat)MetallicBlack
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book32 centro=(0,16,1,12,-3,21) tam=(0,03,0,25,0,17) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientGreen
+  [VE] Ambiente/(Prb)PenHolder/penHolder/penHolder_marker centro=(-1,05,1,06,-1,48) tam=(0,02,0,11,0,01) dist=1,94 mats=(Mat)GradientGrey,(Mat)GradientRed,(Mat)GradientDarkRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book15 centro=(-0,38,1,17,-3,17) tam=(0,05,0,34,0,24) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book14 centro=(0,88,0,67,-3,16) tam=(0,01,0,29,0,20) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book17 centro=(0,90,0,67,-3,16) tam=(0,03,0,29,0,20) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientGreen
+  [VE] Ambiente/(Prb)PenHolder/penHolder/penHolder_pen centro=(-1,01,1,06,-1,50) tam=(0,03,0,13,0,02) dist=1,91 mats=(Mat)GradientBlue,(Mat)MetallicBlack
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book18 centro=(-0,29,1,07,-3,24) tam=(0,03,0,15,0,11) dist=3,15 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)PenHolder/penHolder/penHolder_body centro=(-1,03,0,98,-1,48) tam=(0,10,0,10,0,10) dist=1,87 mats=(Mat)GradientOrange
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book14 centro=(-0,41,1,10,-3,22) tam=(0,05,0,22,0,15) dist=3,12 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book6 centro=(0,72,0,65,-3,17) tam=(0,02,0,25,0,18) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (6) centro=(-1,88,-0,04,-3,19) tam=(2,50,0,10,1,25) dist=2,96 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book1 centro=(-1,32,2,12,-3,20) tam=(0,05,0,30,0,21) dist=3,45 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/Sala_Cafeteira/coffePot/coffePot_lid centro=(-1,50,1,10,1,00) tam=(0,13,0,01,0,14) dist=2,04 mats=(Mat)GradientBeige
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book19 centro=(-0,26,1,12,-3,21) tam=(0,07,0,26,0,18) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)Clock/clock/clock_hour centro=(-3,10,2,34,-2,33) tam=(0,00,0,15,0,21) dist=4,11 mats=(Mat)GradientBlack
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book6 centro=(-1,28,2,09,-3,22) tam=(0,02,0,25,0,17) dist=3,47 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/SM_Bld_Base_Floor_Half_01 (21) centro=(0,61,3,02,-3,19) tam=(2,50,0,10,1,25) dist=2,95 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)Plant2/plant2 (2) centro=(1,33,0,57,-2,51) tam=(0,81,1,09,0,82) dist=2,11 mats=(Mat)GradientDarkGreen,(Mat)GradientBrown,(Mat)GradientDarkBrown
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book3 centro=(-0,96,2,10,-3,21) tam=(0,04,0,26,0,19) dist=3,32 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (20) centro=(-1,88,3,02,-3,19) tam=(2,50,0,10,1,25) dist=3,09 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book23 centro=(-0,17,1,11,-3,21) tam=(0,06,0,23,0,16) dist=3,07 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book34 centro=(0,17,1,14,-3,19) tam=(0,04,0,29,0,20) dist=2,99 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book4 centro=(-1,25,2,10,-3,21) tam=(0,02,0,26,0,19) dist=3,45 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)PlantBox (2)/plantBox centro=(-3,44,0,74,1,13) tam=(0,38,0,49,1,02) dist=3,64 mats=(Mat)GradientGreen,(Mat)GradientDarkGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book30 centro=(0,14,1,09,-3,23) tam=(0,04,0,20,0,14) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientOrange
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book9 centro=(0,79,0,63,-3,18) tam=(0,02,0,22,0,15) dist=3,10 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book5 centro=(-0,65,1,08,-3,24) tam=(0,03,0,17,0,12) dist=3,22 mats=(Mat)GradientGrey,(Mat)GradientBrown
+  [VE] Ambiente/SM_Bld_Base_Wall_01 (1) centro=(-3,23,1,50,2,51) tam=(0,23,3,01,2,50) dist=3,68 mats=Generic_Brick,Parede_Escritorio
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 centro=(-1,88,-0,04,3,05) tam=(2,50,0,10,1,25) dist=3,00 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/(Prb)TrashCan/trashCan/trashCan_pedal centro=(-2,75,0,04,2,91) tam=(0,06,0,03,0,08) dist=4,43 mats=(Mat)GradientOrange
+  [VE] Ambiente/(Prb)Stapler/stapler centro=(-1,36,1,00,-1,46) tam=(0,38,0,18,0,15) dist=1,97 mats=(Mat)GradientBlack,(Mat)MetallicBlack,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book31 centro=(0,12,1,08,-3,23) tam=(0,04,0,18,0,12) dist=3,08 mats=(Mat)GradientGrey,(Mat)GradientBrown
+  [VE] Ambiente/(Prb)PC/PC/PC_mouse centro=(-0,94,0,93,0,54) tam=(0,05,0,01,0,04) dist=1,42 mats=(Mat)GradientGrey
+       Ambiente/SM_Bld_Base_Floor_Half_01 (9) centro=(0,61,-0,04,1,80) tam=(2,50,0,10,1,25) dist=1,85 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book4 centro=(-0,93,2,10,-3,21) tam=(0,02,0,26,0,19) dist=3,32 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)Mug/mug/mug_antiSpill centro=(-0,83,0,94,-1,73) tam=(0,20,0,02,0,20) dist=1,89 mats=(Mat)GradientGrey
+  [VE] Ambiente/(Prb)LoungeChair/loungeChair centro=(-2,46,0,41,-3,07) tam=(1,13,0,81,1,12) dist=3,30 mats=(Mat)GradientBlue,(Mat)GradientDarkBrown
+  [VE] Ambiente/SM_Gen_Bld_Background_11 centro=(-26,05,2,21,4,25) tam=(9,46,20,05,6,69) dist=21,65 mats=Generic_01_A,Generic_Glass_Opaque
+  [VE] Ambiente/(Prb)CeilingLight1/ceilingLight1 (2) centro=(-0,61,3,66,2,80) tam=(3,69,1,70,0,31) dist=3,11 mats=(Mat)GradientBrown,(Mat)EmissiveWarm,(Mat)MetallicBlack
+  [VE] Ambiente/Sala_CanecaCandidato/mug/mug_body centro=(-1,41,1,05,0,32) tam=(0,23,0,15,0,25) dist=1,64 mats=(Mat)GradientBeige
+       Ambiente/SM_Bld_Base_Floor_Half_01 (5) centro=(0,61,-0,04,3,05) tam=(2,50,0,10,1,25) dist=2,86 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book7 centro=(-0,60,1,11,-3,21) tam=(0,04,0,24,0,17) dist=3,15 mats=(Mat)GradientGrey,(Mat)GradientBrown
+  [VE] Ambiente/(Prb)BookPile1/bookPile1 centro=(-1,37,0,96,-1,07) tam=(0,36,0,09,0,49) dist=1,69 mats=(Mat)GradientGrey,(Mat)GradientBlue,(Mat)GradientRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book8 centro=(-0,58,1,11,-3,21) tam=(0,04,0,24,0,17) dist=3,15 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (14) centro=(-1,88,3,02,-1,94) tam=(2,50,0,10,1,25) dist=2,23 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book9 centro=(-1,11,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,36 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book4 centro=(-0,66,1,12,-3,21) tam=(0,04,0,25,0,18) dist=3,16 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)Shelves3/shelves3 centro=(-0,28,1,47,-3,34) tam=(2,61,2,94,0,51) dist=2,99 mats=(Mat)GradientDarkBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book33 centro=(0,23,1,06,-3,25) tam=(0,02,0,13,0,09) dist=3,11 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book3 centro=(0,54,0,64,-3,18) tam=(0,04,0,23,0,16) dist=3,06 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)DocumentHolder/documentHolder centro=(-1,29,0,98,-1,73) tam=(0,40,0,09,0,30) dist=2,06 mats=(Mat)GradientBlue
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book8 centro=(0,81,0,64,-3,17) tam=(0,02,0,25,0,17) dist=3,08 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/SM_Bld_Base_Floor_Half_01 (8) centro=(0,61,-0,04,0,55) tam=(2,50,0,10,1,25) dist=1,34 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book3 centro=(-1,28,2,10,-3,21) tam=(0,04,0,26,0,19) dist=3,46 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)PCCase/PCCase centro=(-1,01,1,27,1,39) tam=(0,78,0,69,0,38) dist=1,60 mats=(Mat)GradientGrey,(Mat)GradientBlack,(Mat)MetallicBlack
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (22) centro=(-1,88,3,02,-0,70) tam=(2,50,0,10,1,25) dist=1,86 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/Sala_PlacaEmpresa/Texto centro=(-3,08,2,41,0,02) tam=(0,00,0,22,1,41) dist=3,51 mats=LiberationSans SDF Material
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (12) centro=(-1,88,3,02,3,05) tam=(2,50,0,10,1,25) dist=3,14 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/(Prb)TrashCan/trashCan/trashCan_cover centro=(-2,92,0,50,2,91) tam=(0,36,0,07,0,45) dist=4,21 mats=(Mat)GradientOrange
+       Ambiente/(Prb)Plant1/plant1 centro=(0,22,1,64,-3,32) tam=(0,36,0,51,0,28) dist=3,08 mats=(Mat)GradientBrown,(Mat)GradientDarkBrown,(Mat)GradientDarkRed
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book2 centro=(-1,43,2,08,-3,23) tam=(0,03,0,23,0,16) dist=3,55 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (17) centro=(0,61,3,02,0,55) tam=(2,50,0,10,1,25) dist=1,62 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book2 centro=(-0,99,2,08,-3,23) tam=(0,03,0,23,0,16) dist=3,36 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)Mug/mug/mug_body centro=(-0,81,1,02,-1,74) tam=(0,25,0,15,0,24) dist=1,83 mats=(Mat)GradientBeige
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book1 centro=(0,75,0,67,-3,16) tam=(0,03,0,30,0,21) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientOrange
+  [VE] Ambiente/(Prb)OfficeChair/officeChair centro=(-1,97,0,72,-0,07) tam=(0,73,1,23,0,82) dist=1,91 mats=(Mat)MetallicBlack,(Mat)GradientBlack,(Mat)GradientRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book6 centro=(-0,62,1,12,-3,21) tam=(0,05,0,24,0,17) dist=3,16 mats=(Mat)GradientGrey,(Mat)GradientOrange
+       Ambiente/SM_Bld_Base_Floor_Half_01 (7) centro=(0,61,-0,04,-1,94) tam=(2,50,0,10,1,25) dist=1,81 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book36 centro=(-0,20,1,14,-3,19) tam=(0,04,0,29,0,20) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientOrange
+  [VE] Ambiente/(Prb)Clock/clock/clock_body centro=(-3,09,2,37,-2,28) tam=(0,05,0,58,0,58) dist=3,93 mats=(Mat)GradientBlack,(Mat)GradientGrey
+  [VE] Ambiente/SM_Gen_Bld_Background_03 centro=(-24,82,-1,74,-2,59) tam=(6,50,17,39,8,35) dist=21,87 mats=Generic_01_A,Generic_Glass_Opaque
+  [VE] Ambiente/SM_Gen_Bld_Background_01 centro=(-24,20,-0,92,-10,28) tam=(8,64,8,91,8,24) dist=21,07 mats=Generic_01_A,Generic_Glass_Opaque
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book3 centro=(-1,39,2,10,-3,21) tam=(0,04,0,26,0,19) dist=3,51 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)CeilingLight1/ceilingLight1 centro=(-0,61,3,66,-2,53) tam=(3,69,1,70,0,31) dist=2,70 mats=(Mat)GradientBrown,(Mat)EmissiveWarm,(Mat)MetallicBlack
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book27 centro=(0,06,1,12,-3,21) tam=(0,04,0,25,0,17) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book2 centro=(0,64,0,64,-3,18) tam=(0,03,0,23,0,16) dist=3,07 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (10) centro=(0,61,-0,04,-3,19) tam=(2,50,0,10,1,25) dist=2,81 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book2 centro=(-1,32,2,08,-3,23) tam=(0,03,0,23,0,16) dist=3,49 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book1 centro=(-1,21,2,12,-3,20) tam=(0,05,0,30,0,21) dist=3,40 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book8 centro=(-1,47,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,52 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/SM_Bld_Base_Wall_Window_Double_01/SM_Bld_Base_Wall_Window_Double_01_Glass centro=(-3,23,1,33,0,02) tam=(0,00,1,29,2,22) dist=3,53 mats=Generic_Glass
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book4 centro=(-1,36,2,10,-3,21) tam=(0,02,0,26,0,19) dist=3,50 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)DeskPlant/deskPlant centro=(-0,89,1,14,-3,16) tam=(0,22,0,29,0,19) dist=3,15 mats=(Mat)GradientBrown,(Mat)GradientDarkBrown,(Mat)GradientGreen
+       Ambiente/SM_Bld_Base_Wall_01 centro=(1,88,1,50,0,04) tam=(0,23,3,01,2,50) dist=1,47 mats=Generic_Brick,Parede_Escritorio
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book5 centro=(0,70,0,65,-3,17) tam=(0,02,0,26,0,19) dist=3,05 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)Plant2/plant2 centro=(-0,78,2,62,-3,23) tam=(0,40,0,55,0,41) dist=3,21 mats=(Mat)GradientDarkGreen,(Mat)GradientBrown,(Mat)GradientDarkBrown
+  [VE] Ambiente/SM_Bld_Base_Wall_Window_Double_01 centro=(-3,23,1,51,0,02) tam=(0,26,3,01,2,50) dist=3,40 mats=Generic_01_A,Generic_Brick,Parede_Escritorio
+       Ambiente/SM_Bld_Base_Floor_Half_01 (13) centro=(0,61,3,02,3,05) tam=(2,50,0,10,1,25) dist=2,99 mats=Generic_Concrete,Generic_Wood
+  [VE] Ambiente/(Prb)PlantBox/plantBox centro=(-3,44,0,74,-0,77) tam=(0,38,0,49,1,02) dist=3,57 mats=(Mat)GradientGreen,(Mat)GradientDarkGrey,(Mat)GradientBrown
+  [VE] Ambiente/(Prb)DocumentHolder (1)/documentHolder centro=(-1,29,1,07,-1,73) tam=(0,40,0,09,0,30) dist=2,04 mats=(Mat)GradientBlue
+  [VE] Ambiente/Sala_CanecaCandidato/mug/mug_antiSpill centro=(-1,42,0,96,0,30) tam=(0,19,0,02,0,19) dist=1,69 mats=(Mat)GradientGrey
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book16 centro=(0,51,0,67,-3,16) tam=(0,01,0,29,0,20) dist=3,01 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/(Prb)TrashCan/trashCan/trashCan_body centro=(-2,91,0,25,2,91) tam=(0,40,0,48,0,46) dist=4,19 mats=(Mat)GradientOrange
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book6 centro=(-1,16,2,09,-3,22) tam=(0,02,0,25,0,17) dist=3,42 mats=(Mat)GradientGrey,(Mat)GradientRed
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book25 centro=(-0,01,1,13,-3,20) tam=(0,04,0,26,0,19) dist=3,02 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book9 centro=(-1,43,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,50 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Floor_Half_01 (15) centro=(0,61,3,02,-1,94) tam=(2,50,0,10,1,25) dist=2,02 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile2/bookPile2/bookPile2_book1 centro=(-0,88,2,12,-3,20) tam=(0,05,0,30,0,21) dist=3,27 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)PC/PC/PC_monitor centro=(-0,78,1,23,0,77) tam=(0,21,0,55,0,80) dist=1,08 mats=(Mat)GradientGrey,(Mat)MetallicBlack
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book15 centro=(0,59,0,67,-3,16) tam=(0,06,0,30,0,21) dist=3,01 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Wall_Corner_01 (1) centro=(0,69,1,50,2,56) tam=(2,61,3,01,2,61) dist=1,36 mats=Generic_Brick,Parede_Escritorio
+  [VE] Ambiente/SM_Bld_Base_Wall_Corner_01 (3) centro=(-2,04,1,50,-2,52) tam=(2,61,3,01,2,61) dist=1,52 mats=Generic_Brick,Parede_Escritorio
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book5 centro=(-1,23,2,09,-3,22) tam=(0,02,0,25,0,18) dist=3,44 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/SM_Bld_Base_Wall_Corner_01 (2) centro=(0,64,1,50,-2,52) tam=(2,74,3,01,2,61) dist=1,11 mats=Generic_Brick,Parede_Escritorio
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book24 centro=(-0,04,1,13,-3,20) tam=(0,06,0,27,0,19) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book9 centro=(-1,54,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,56 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book17 centro=(-0,31,1,18,-3,17) tam=(0,05,0,36,0,25) dist=3,00 mats=(Mat)GradientGrey,(Mat)GradientOrange
+       Ambiente/SM_Bld_Base_Wall_Door_Large_01 centro=(-1,85,1,50,3,76) tam=(2,50,3,01,0,29) dist=3,82 mats=Generic_Brick,Generic_01_A,Parede_Escritorio
+  [VE] Ambiente/(Prb)CeilingLight1/ceilingLight1 (1) centro=(-0,61,3,66,-0,11) tam=(3,69,1,70,0,31) dist=1,46 mats=(Mat)GradientBrown,(Mat)EmissiveWarm,(Mat)MetallicBlack
+  [VE] Ambiente/(Prb)ConferenceTable/conferenceTable centro=(-0,78,0,48,-0,19) tam=(1,83,0,94,3,66) dist=0,44 mats=(Mat)GradientDarkBrown,(Mat)MetallicBlack,(Mat)GradientBrown,(Mat)GradientBlack
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (3) centro=(-1,88,-0,04,-0,70) tam=(2,50,0,10,1,25) dist=1,63 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book26 centro=(0,01,1,12,-3,21) tam=(0,04,0,25,0,18) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)PenHolder/penHolder/penHolder_pencil centro=(-1,02,1,06,-1,45) tam=(0,01,0,13,0,03) dist=1,89 mats=(Mat)GradientBlue,(Mat)GradientGrey,(Mat)MetallicBlack
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book20 centro=(-0,22,1,14,-3,19) tam=(0,06,0,29,0,20) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientBlue
+  [VE] Ambiente/SM_Gen_Bld_Background_01 (1) centro=(-24,20,-0,92,-17,72) tam=(8,64,8,91,8,24) dist=24,28 mats=Generic_01_A,Generic_Glass_Opaque
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book7 centro=(0,77,0,64,-3,17) tam=(0,02,0,25,0,17) dist=3,08 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book11 centro=(-0,51,1,14,-3,19) tam=(0,08,0,29,0,20) dist=3,09 mats=(Mat)GradientGrey,(Mat)GradientOrange
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book1 centro=(-0,74,1,14,-3,19) tam=(0,06,0,29,0,20) dist=3,16 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book4 centro=(0,67,0,65,-3,17) tam=(0,04,0,26,0,19) dist=3,05 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile2 (2)/bookPile2/bookPile2_book5 centro=(-1,34,2,09,-3,22) tam=(0,02,0,25,0,18) dist=3,49 mats=(Mat)GradientGrey,(Mat)GradientBrown
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (1) centro=(-1,88,-0,04,1,80) tam=(2,50,0,10,1,25) dist=2,07 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book16 centro=(-0,35,1,09,-3,23) tam=(0,07,0,19,0,13) dist=3,13 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book11 centro=(0,83,0,61,-3,20) tam=(0,02,0,18,0,12) dist=3,15 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)PC/PC/PC_monitorStand centro=(-0,73,1,08,0,78) tam=(0,24,0,30,0,27) dist=1,18 mats=(Mat)GradientGrey
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book18 centro=(0,92,0,63,-3,18) tam=(0,01,0,22,0,15) dist=3,13 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/SM_Bld_Door_01 (1) centro=(-1,85,1,25,3,64) tam=(1,15,2,49,0,32) dist=3,91 mats=(Txt)GradientDarkbrown
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book10 centro=(0,85,0,62,-3,19) tam=(0,02,0,20,0,14) dist=3,13 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book37 centro=(0,19,1,14,-3,19) tam=(0,06,0,29,0,20) dist=2,99 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book28 centro=(0,10,1,12,-3,21) tam=(0,04,0,25,0,17) dist=3,03 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/(Prb)Clock/clock/clock_seconds centro=(-3,09,2,32,-2,22) tam=(0,00,0,19,0,24) dist=4,03 mats=(Mat)GradientDarkRed
+  [VE] Ambiente/Sala_Cafeteira/coffePot/coffePot_body centro=(-1,50,1,02,1,03) tam=(0,17,0,14,0,23) dist=2,01 mats=(Mat)GradientOrange
+       Ambiente/(Prb)BookPile3/bookPile3/bookPile3_book12 centro=(0,87,0,64,-3,17) tam=(0,01,0,25,0,17) dist=3,09 mats=(Mat)GradientGrey,(Mat)GradientBrown
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book35 centro=(-0,12,1,14,-3,19) tam=(0,09,0,30,0,21) dist=3,01 mats=(Mat)GradientGrey,(Mat)GradientGreen
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book3 centro=(-0,68,1,12,-3,21) tam=(0,04,0,24,0,17) dist=3,17 mats=(Mat)GradientGrey,(Mat)GradientBlue
+       Ambiente/(Prb)BookPile2 (1)/bookPile2/bookPile2_book8 centro=(-1,36,2,11,-3,20) tam=(0,06,0,30,0,21) dist=3,47 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] Ambiente/SM_Bld_Base_Floor_Half_01 (16) centro=(-1,88,3,02,0,55) tam=(2,50,0,10,1,25) dist=1,86 mats=Generic_Concrete,Generic_Wood
+       Ambiente/(Prb)BookPile7/bookPile7/bookPile7_book12 centro=(-0,47,1,10,-3,22) tam=(0,04,0,22,0,15) dist=3,14 mats=(Mat)GradientGrey,(Mat)GradientRed
+  [VE] indian_man_with_suit/Object_11 centro=(-1,64,2,05,-0,11) tam=(0,23,0,26,0,20) dist=1,91 mats=avaturn_hair_1_material
+  [VE] indian_man_with_suit/Object_7 centro=(-1,62,1,15,-0,11) tam=(0,43,1,99,1,84) dist=1,71 mats=avaturn_body_material
+  [VE] indian_man_with_suit/Object_15 centro=(-1,63,1,10,-0,12) tam=(0,40,1,71,1,59) dist=1,73 mats=avaturn_look_0_material
+  [VE] indian_man_with_suit/Object_13 centro=(-1,53,0,24,-0,11) tam=(0,33,0,28,0,34) dist=1,93 mats=avaturn_shoes_0_material
+  [VE] indian_man_with_suit/Object_9 centro=(-1,64,2,04,-0,12) tam=(0,21,0,25,0,19) dist=1,92 mats=avaturn_hair_0_material
+
+TRIANGULOS POR OBJETO (top 30, cena inteira, renderers ativos)
+  TOTAL: 679397 triângulos, 501596 vértices, 171 malhas
+    110643  Ambiente/(Prb)Plant2
+     92416  Ambiente/(Prb)BookPile7
+     49227  Ambiente/(Prb)PlantBox (1)
+     49227  Ambiente/(Prb)PlantBox (2)
+     49227  Ambiente/(Prb)PlantBox
+     43776  Ambiente/(Prb)BookPile3
+     25044  Ambiente/(Prb)PenHolder
+     21888  Ambiente/(Prb)BookPile2
+     21888  Ambiente/(Prb)BookPile2 (2)
+     21888  Ambiente/(Prb)BookPile2 (1)
+     21610  Ambiente/(Prb)Plant1
+     20254  Ambiente/(Prb)OfficeChair
+     17864  Ambiente/(Prb)Clock
+     17656  Ambiente/(Prb)DeskPlant
+     11000  Ambiente/(Prb)PC
+     10384  indian_man_with_suit/Object_7 [skinned]
+      8412  Ambiente/(Prb)Shelves3
+      7820  Ambiente/(Prb)Mug
+      7820  Ambiente/Sala_CanecaCandidato
+      7698  Ambiente/Sala_Cafeteira
+      6896  Ambiente/Sala_Bebedouro
+      5512  Ambiente/(Prb)TrashCan
+      5409  indian_man_with_suit/Object_15 [skinned]
+      5364  indian_man_with_suit/Object_13 [skinned]
+      5052  Ambiente/(Prb)CeilingLight1
+      4864  Ambiente/(Prb)BookPile1
+      4850  Ambiente/(Prb)ConferenceTable
+      2740  Ambiente/(Prb)DocumentHolder (2)
+      2740  Ambiente/(Prb)DocumentHolder
+      2740  Ambiente/(Prb)DocumentHolder (1)
+
+  Maiores malhas individuais:
+     49227  Ambiente/(Prb)PlantBox (1)/plantBox
+     49227  Ambiente/(Prb)PlantBox (2)/plantBox
+     49227  Ambiente/(Prb)PlantBox/plantBox
+     36881  Ambiente/(Prb)Plant2/plant2 (1)
+     36881  Ambiente/(Prb)Plant2/plant2 (2)
+     36881  Ambiente/(Prb)Plant2/plant2
+     21610  Ambiente/(Prb)Plant1/plant1
+     20254  Ambiente/(Prb)OfficeChair/officeChair
+     17700  Ambiente/(Prb)Clock/clock/clock_body
+     17656  Ambiente/(Prb)DeskPlant/deskPlant
+     12076  Ambiente/(Prb)PenHolder/penHolder/penHolder_pen
+     10384  indian_man_with_suit/Object_7 [skinned]
+      8412  Ambiente/(Prb)Shelves3/shelves3
+      7884  Ambiente/(Prb)PC/PC/PC_keyboard
+      7520  Ambiente/Sala_CanecaCandidato/mug/mug_body
+
+MATERIAIS
+  (Mat)GradientGrey usos=95 shader=Universal Render Pipeline/Lit tex=(Txt)GradientGrey tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientGrey.mat
+  (Mat)GradientBrown usos=37 shader=Universal Render Pipeline/Lit tex=(Txt)GradientBrown tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientBrown.mat
+  (Mat)GradientBlue usos=29 shader=Universal Render Pipeline/Lit tex=(Txt)GradientBlue tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientBlue.mat
+  Generic_Concrete usos=24 shader=Synty/Generic_Basic tex=- tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Synty/PolygonGeneric/Materials/Generic_Concrete.mat
+  Generic_Wood usos=24 shader=Synty/Generic_Basic tex=- tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Synty/PolygonGeneric/Materials/Generic_Wood.mat
+  (Mat)GradientRed usos=24 shader=Universal Render Pipeline/Lit tex=(Txt)GradientRed tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientRed.mat
+  (Mat)GradientOrange usos=14 shader=Universal Render Pipeline/Lit tex=(Txt)GradientOrange tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientOrange.mat
+  (Mat)GradientGreen usos=14 shader=Universal Render Pipeline/Lit tex=(Txt)GradientGreen tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientGreen.mat
+  (Mat)MetallicBlack usos=11 shader=Universal Render Pipeline/Lit tex=- tiling=(1.00, 1.00) cor=RGBA(0.173, 0.173, 0.173, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)MetallicBlack.mat
+  (Mat)GradientDarkBrown usos=9 shader=Universal Render Pipeline/Lit tex=(Txt)GradientDarkbrown tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientDarkBrown.mat
+  (Mat)GradientBlack usos=8 shader=Universal Render Pipeline/Lit tex=(Txt)GradientBlack tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientBlack.mat
+  Generic_Brick usos=7 shader=Synty/Generic_Basic tex=- tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Synty/PolygonGeneric/Materials/Generic_Brick.mat
+  Parede_Escritorio usos=7 shader=Universal Render Pipeline/Lit tex=- tiling=(1.00, 1.00) cor=RGBA(0.950, 0.930, 0.890, 1.000) path=Assets/Materials/Parede_Escritorio.mat
+  Generic_01_A usos=6 shader=Synty/Generic_Standard tex=- tiling=(1.00, 1.00) cor=RGBA(4.595, 4.234, 3.694, 1.000) path=Assets/Synty/PolygonGeneric/Materials/Alts/Generic_01_A.mat
+  Generic_Glass_Opaque usos=4 shader=Synty/Generic_Basic tex=- tiling=(1.00, 1.00) cor=RGBA(0.084, 0.141, 0.254, 1.000) path=Assets/Synty/PolygonGeneric/Materials/Generic_Glass_Opaque.mat
+  (Mat)GradientDarkGreen usos=3 shader=Universal Render Pipeline/Lit tex=(Txt)GradientDarkgreen tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientDarkGreen.mat
+  (Mat)GradientDarkGrey usos=3 shader=Universal Render Pipeline/Lit tex=(Txt)GradientDarkgrey tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientDarkGrey.mat
+  (Mat)GradientDarkRed usos=3 shader=Universal Render Pipeline/Lit tex=(Txt)GradientDarkred tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientDarkRed.mat
+  (Mat)GradientBeige usos=3 shader=Universal Render Pipeline/Lit tex=(Txt)GradientBeige tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)GradientBeige.mat
+  (Mat)EmissiveWarm usos=3 shader=Universal Render Pipeline/Lit tex=- tiling=(1.00, 1.00) cor=RGBA(0.906, 0.906, 0.906, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Mat)EmissiveWarm.mat
+  Placa_Fundo usos=1 shader=Universal Render Pipeline/Lit tex=- tiling=(1.00, 1.00) cor=RGBA(0.100, 0.160, 0.270, 1.000) path=Assets/Materials/Placa_Fundo.mat
+  LiberationSans SDF Material usos=1 shader=TextMeshPro/Mobile/Distance Field tex=LiberationSans SDF Atlas tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+  Generic_Glass usos=1 shader=Synty/Generic_Basic tex=- tiling=(1.00, 1.00) cor=RGBA(0.545, 0.887, 0.925, 0.290) path=Assets/Synty/PolygonGeneric/Materials/Generic_Glass.mat
+  (Txt)GradientDarkbrown usos=1 shader=Universal Render Pipeline/Lit tex=(Txt)GradientDarkbrown tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/nappin/OfficeEssentialsPack/Materials/(Txt)GradientDarkbrown.mat
+  avaturn_hair_1_material usos=1 shader=UnityGLTF/PBRGraph tex=Texture_3  tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Entrevistador/indian_man_with_suit.glb
+  avaturn_body_material usos=1 shader=UnityGLTF/PBRGraph tex=Texture_0  tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Entrevistador/indian_man_with_suit.glb
+  avaturn_look_0_material usos=1 shader=UnityGLTF/PBRGraph tex=Texture_8  tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Entrevistador/indian_man_with_suit.glb
+  avaturn_shoes_0_material usos=1 shader=UnityGLTF/PBRGraph tex=Texture_5  tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Entrevistador/indian_man_with_suit.glb
+  avaturn_hair_0_material usos=1 shader=UnityGLTF/PBRGraph tex=Texture_3  tiling=(1.00, 1.00) cor=RGBA(1.000, 1.000, 1.000, 1.000) path=Assets/Entrevistador/indian_man_with_suit.glb

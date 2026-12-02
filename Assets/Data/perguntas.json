@@ -1,0 +1,3440 @@
+{
+  "fases": [
+    {
+      "numero": 1,
+      "nome": "Recepcao e Boas-Vindas",
+      "perguntas": [
+        {
+          "id": 1,
+          "textoNPC": "Olá, seja muito bem-vindo ao nosso processo seletivo! Pode se sentar e ficar à vontade.",
+          "alternativas": [
+            {
+              "texto": "Olá, muito obrigado! É um prazer estar aqui hoje.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Com licença, obrigado. Já estou me acomodando.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Bom dia, obrigado pela recepção. O espaço de vocês é excelente.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado. Vamos começar quando você estiver pronto.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "textoNPC": "Bom dia! É um prazer receber você aqui hoje para conversarmos sobre o seu perfil.",
+          "alternativas": [
+            {
+              "texto": "Bom dia! O prazer é todo meu, estava ansioso por este momento.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Olá, bom dia. Agradeço a oportunidade de apresentar meu perfil.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Bom dia. Eu também fico feliz em poder conversar com vocês hoje.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Bom dia! Espero corresponder às expectativas de vocês nesta conversa.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "textoNPC": "Olá! Tudo bem? Conseguiu encontrar o nosso escritório facilmente ou teve alguma dificuldade no caminho?",
+          "alternativas": [
+            {
+              "texto": "Tudo ótimo por aqui! O caminho foi bem tranquilo e a localização de vocês é excelente.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Olá, tudo bem. Confesso que o trânsito estava um pouco pesado, mas cheguei sem problemas.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tudo bem! Conseguiu achar facilmente sim, o GPS me trouxe direto para a entrada.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Oi, tudo certo. Foi bem fácil de achar, não tive nenhuma dificuldade.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "textoNPC": "Seja bem-vindo. Antes de começarmos, gostaria de uma água ou de um café?",
+          "alternativas": [
+            {
+              "texto": "Muito obrigado, aceito um copo de água, por favor.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um café seria excelente para começarmos bem, obrigado!",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Estou satisfeito por enquanto, mas agradeço muito pela gentileza.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Não preciso de nada no momento, obrigado. Podemos avançar.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "textoNPC": "Olá. Para darmos início de forma tranquila, como você se chama e como está o seu dia até aqui?",
+          "alternativas": [
+            {
+              "texto": "Meu nome é [Nome]. Meu dia está ótimo e muito produtivo, obrigado por perguntar.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu me chamo [Nome]. Tudo correndo bem por aqui, com bastante expectativa para a nossa conversa.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Olá, sou o [Nome]. Meu dia está bem tranquilo até o momento.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Me chamo [Nome] e o meu dia está excelente, feliz por estar aqui.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "textoNPC": "Prazer em conhecer você. O objetivo hoje é um bate-papo leve para conhecermos suas competências comportamentais.",
+          "alternativas": [
+            {
+              "texto": "O prazer é meu! Acho ótimo esse formato focado no comportamento e no dia a dia.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Perfeito. Estou à disposição para compartilhar minhas experiências com você.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Excelente. Gosto dessa abordagem mais leve para uma entrevista.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Muito bom. Estou pronto para conversarmos sobre as minhas competências.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "textoNPC": "Fique tranquilo, este é um espaço seguro de conversa. Como você está se sentindo para a entrevista de hoje?",
+          "alternativas": [
+            {
+              "texto": "Estou me sentindo muito bem, confiante e preparado para as perguntas.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Confesso que dá um frio na barriga natural, mas estou bem animado com a oportunidade.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Estou tranquilo e focado em dar o meu melhor aqui hoje.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Estou calmo. Esse ambiente controlado ajuda bastante a diminuir a ansiedade.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "textoNPC": "Bom dia. Vamos começar com calma. Me conte um pouco sobre como você costuma quebrar o gelo em novos ambientes?",
+          "alternativas": [
+            {
+              "texto": "Eu costumo sorrir, me apresentar e tentar encontrar algum assunto em comum com as pessoas.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Geralmente sou um pouco mais observador no começo, mas logo puxo conversa de forma natural.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Gosto de fazer perguntas simples sobre o ambiente para demonstrar interesse pelo outro.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu tento ser o mais espontâneo e educado possível para deixar as pessoas confortáveis.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "textoNPC": "Seja bem-vindo. Obrigado por disponibilizar seu tempo para estar aqui conosco hoje.",
+          "alternativas": [
+            {
+              "texto": "Eu é que agradeço! Considero este processo uma grande prioridade na minha rotina.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Imagina, foi um prazer me organizar para estar aqui com vocês.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado. Para mim, investir tempo nesta oportunidade faz todo o sentido.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu agradeço o convite. Estava ansioso por essa agenda.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "textoNPC": "Olá! É excelente ter você aqui. Está pronto para darmos início às nossas perguntas?",
+          "alternativas": [
+            {
+              "texto": "Com certeza! Estou totalmente pronto e focado.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sim, podemos começar! Estou bem preparado para o roteiro.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Perfeito, as expectativas são as melhores. Pode mandar a primeira.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tudo pronto por aqui. Vamos em frente.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "textoNPC": "Prazer. Aqui buscamos pessoas autênticas, então pode responder às questões com total sinceridade, tudo bem?",
+          "alternativas": [
+            {
+              "texto": "Combinado! Minhas respostas serão baseadas nas minhas experiências reais.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Perfeito, concordo totalmente. A transparência é o melhor caminho.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tudo bem, pode deixar. Vou expor o que realmente penso e faço.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Certo. Acho ótimo que a empresa valorize a autenticidade dos candidatos.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "textoNPC": "Bom dia! Vamos começar o nosso bate-papo. O que você fez de interessante no seu dia antes de vir para cá?",
+          "alternativas": [
+            {
+              "texto": "Aproveitei a manhã para dar uma revisada nos meus projetos e fazer uma caminhada.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu tomei um bom café da manhã com calma e me concentrei para o nosso encontro.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Organizei algumas tarefas pendentes da faculdade para ficar com a mente livre para a entrevista.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu li algumas notícias matinais e me preparei psicologicamente para vir até aqui.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "textoNPC": "Seja bem-vindo. Espero que nossa conversa seja muito produtiva para ambos os lados.",
+          "alternativas": [
+            {
+              "texto": "Também espero que sim! Quero agregar valor e entender se temos sinergia.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Com certeza será. Tenho muito interesse em conhecer mais sobre a cultura de vocês.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado. Tenho certeza de que será uma excelente troca de experiências.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Estou otimista de que teremos um ótimo bate-papo hoje.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "textoNPC": "Olá. Antes de entrarmos nas perguntas difíceis, me diga: o que te motivou a acordar animado hoje?",
+          "alternativas": [
+            {
+              "texto": "Saber que eu teria essa oportunidade de entrevista foi a minha maior motivação.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "O desejo constante de aprender coisas novas e enfrentar novos desafios profissionais.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acordei animado pela chance de dar mais um passo em direção aos meus objetivos de carreira.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "A perspectiva de construir novos projetos e mostrar o meu potencial hoje.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "textoNPC": "Tudo pronto por aí? Podemos dar início oficial à nossa entrevista comportamental?",
+          "alternativas": [
+            {
+              "texto": "Tudo pronto por aqui! Pode dar o pontapé inicial.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sim, estou preparado. Vamos começar.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Certo, foco total. Estou pronto para as perguntas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tudo em ordem. Vamos dar início ao processo.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nome": "Comunicacao e Relacionamento Interpessoal",
+      "perguntas": [
+        {
+          "id": 16,
+          "textoNPC": "Comunicação é a base de tudo. Como você avalia a sua capacidade de expressar ideias complexas de forma simples?",
+          "alternativas": [
+            {
+              "texto": "Acho que me saio muito bem. Costumo usar metáforas e focar no objetivo principal para garantir que todos entendam.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu procuro falar com bastante calma e, se percebo que a pessoa não entendeu, eu tento repetir as mesmas palavras para não confundir.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 1
+            },
+            {
+              "texto": "Avalio como excelente. Eu domino bem a oratória e costumo explicar detalhadamente cada etapa técnica, do início ao fim.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Depende muito do público, mas no geral eu prefiro que as pessoas façam perguntas no final se algo não tiver ficado muito claro.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "textoNPC": "Me descreva uma situação em que você precisou explicar algo técnico para alguém que não entendia nada do assunto.",
+          "alternativas": [
+            {
+              "texto": "Precisei explicar um procedimento para um colega novo. Foquei em criar um passo a passo visual e evitei termos técnicos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Aconteceu recentemente. Eu expliquei o processo inteiro e, como a pessoa ficou em silêncio, assumi que ela tinha compreendido.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 1
+            },
+            {
+              "texto": "Tive que explicar as regras de um sistema complexo. Mostrei o manual completo e reforcei que seguir o padrão era obrigatório.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Uma vez precisei explicar um conceito acadêmico. Tentei resumir ao máximo para a conversa não ficar muito cansativa ou longa.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "textoNPC": "Se você perceber que um colega de trabalho entendeu uma instrução sua de forma totalmente errada, o que você faz?",
+          "alternativas": [
+            {
+              "texto": "Eu chamo o colega para uma conversa rápida, assumo a responsabilidade pela falta de clareza e refaço a explicação com ele.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu espero ele terminar a tarefa para ver se o resultado final sai correto, evitando parecer que estou corrigindo o trabalho dele.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu aponto imediatamente onde ele errou e reitero a instrução original de forma mais direta para que ele corrija na hora.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu tento mandar um e-mail reforçando os pontos principais para que ele tenha um documento para consultar e perceber a falha.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "textoNPC": "Como você reage quando alguém interrompe a sua fala no meio de uma reunião importante?",
+          "alternativas": [
+            {
+              "texto": "Eu ouço a interrupção e, de forma educada, retomo a palavra dizendo que gostaria de concluir o raciocínio antes de abrirmos para debate.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu deixo a pessoa falar tudo o que ela quer e depois, se houver tempo na reunião, eu tento voltar ao ponto onde parei.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu continuo falando um pouco mais alto para demonstrar que ainda estou com a palavra e que a interrupção foi inoportuna.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acho natural em reuniões dinâmicas. Eu mudo o foco para o assunto que a pessoa trouxe e tento complementar com a minha ideia.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "textoNPC": "Me conte sobre uma vez em que você precisou persuadir sua equipe ou seus colegas a aceitarem uma ideia sua.",
+          "alternativas": [
+            {
+              "texto": "Apresentei dados práticos e mostrei os benefícios que a ideia traria para o resultado final do grupo, abrindo espaço para sugestões.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Defendi minha ideia com bastante entusiasmo e, como a maioria não se opôs formalmente, seguimos com o meu plano.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 1
+            },
+            {
+              "texto": "Argumentei de forma firme que a minha proposta era a mais segura técnica e logicamente, até que o grupo concordasse comigo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tentei conversar individualmente com as pessoas mais próximas antes da reunião para conseguir o apoio delas com antecedência.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "textoNPC": "Se você notar que o clima entre seus colegas de equipe está pesado ou tenso, qual é a sua postura?",
+          "alternativas": [
+            {
+              "texto": "Procuro manter a neutralidade, mas busco focar a comunicação nas tarefas e no respeito mútuo para aliviar o estresse.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu prefiro não me envolver e sigo fazendo o meu trabalho de forma isolada até que o clima melhore naturalmente.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu chamo os envolvidos para conversar e tento sugerir uma mudança na rotina para resolver o problema de convivência imediatamente.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento descontrair o ambiente fazendo algumas brincadeiras ou mudando de assunto sempre que a tensão começa a aparecer.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "textoNPC": "Como você lida com feedbacks negativos? Me dê um exemplo de um feedback que você recebeu e mudou seu comportamento.",
+          "alternativas": [
+            {
+              "texto": "Recebo como oportunidade. Uma vez me disseram que eu era muito centralizador; passei a delegar mais e confiar no grupo.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu ouço com atenção e procuro não rebater na hora, mesmo que eu não concorde totalmente com a percepção da pessoa.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Analiso friamente. Se a crítica fizer sentido técnico, eu corrijo o processo, mas busco justificar o contexto do porquê agi daquela forma.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Lido de forma tranquila. Geralmente agradeço o comentário e procuro focar nas minhas qualidades para não perder a motivação.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "textoNPC": "Você prefere se comunicar por mensagens escritas e e-mails ou prefere resolver pendências conversando cara a cara?",
+          "alternativas": [
+            {
+              "texto": "Prefiro alinhar conversando cara a cara pela rapidez, mas sempre formalizo os pontos principais por escrito logo em seguida.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro e-mails e mensagens, pois sinto que tenho mais tempo para estruturar meu pensamento sem a pressão de uma resposta imediata.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro cara a cara. Acho que a escrita abre muita margem para dupla interpretação e atrasa a tomada de decisão.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Uso os dois de forma igual, dependendo do meu nível de intimidade com a pessoa ou da urgência do assunto.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "textoNPC": "Descreva um momento em que você teve que dar um feedback difícil para um colega ou parceiro de projeto.",
+          "alternativas": [
+            {
+              "texto": "Pontuei os fatos de forma objetiva, foquei no impacto do comportamento dele no projeto e sugeri formas de melhorarmos juntos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Apontei o problema com bastante cuidado e usei muitos elogios antes e depois para garantir que ele não ficasse chateado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fui direto ao ponto e reforcei que o desempenho dele estava desalinhado com o padrão exigido, cobrando uma mudança imediata.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tentei dar o feedback de forma sutil durante uma conversa informal, esperando que ele entendesse a indireta e se corrigisse.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "textoNPC": "Como você reage quando as pessoas não prestam atenção enquanto você está fazendo uma apresentação?",
+          "alternativas": [
+            {
+              "texto": "Mudo a dinâmica da apresentação, faço perguntas abertas ao público ou mudo o tom de voz para reconectar as pessoas.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Continuo falando normalmente até o fim do slide, tentando ignorar a falta de atenção para não demonstrar nervosismo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 1
+            },
+            {
+              "texto": "Faço uma pausa estratégica em silêncio até que as pessoas percebam a interrupção e voltem a focar na apresentação.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento acelerar a explicação dos conteúdos restantes para encerrar a apresentação mais rápido e não tomar o tempo deles.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "textoNPC": "Se um cliente ou gestor falar com você de forma ríspida ou impaciente, como você conduz a conversa?",
+          "alternativas": [
+            {
+              "texto": "Mantenho o tom de voz profissional, escuto a demanda por trás da impaciência e foco em apresentar a solução para o problema.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Peço desculpas imediatamente pelo incômodo e tento atender o pedido dele o mais rápido possível para encerrar o contato.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Respondo de forma firme e exijo que a conversa seja mantida dentro dos limites do respeito profissional para continuarmos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento acalmar a pessoa justificando os motivos que causaram a situação, explicando que nem tudo dependia de mim.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "textoNPC": "O que significa escuta ativa para você e como você aplica isso no seu dia a dia?",
+          "alternativas": [
+            {
+              "texto": "Significa ouvir prestando total atenção ao interlocutor, sem julgar ou formular respostas na mente antes de ele concluir.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Para mim é ouvir o que o outro diz e concordar com os pontos de vista dele para evitar conflitos desnecessários no grupo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Significa extrair as informações e dados úteis da fala do outro para usá-los na otimização dos processos internos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "É demonstrar interesse balançando a cabeça e fazendo anotações durante a conversa para que a pessoa se sinta valorizada.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "textoNPC": "Me dê um exemplo de uma situação em que uma falha de comunicação causou um problema e como você o resolveu.",
+          "alternativas": [
+            {
+              "texto": "Um prazo foi entendido errado. Assim que percebi, reuni os envolvidos, esclareci o mal-entendido e refizemos o cronograma juntos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Faltou uma informação em um relatório. Eu assumi a culpa pelo erro, mesmo sem ter certeza se a falha tinha sido minha, e refiz o arquivo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um colega esqueceu de me passar um dado. Chamei a atenção dele para a importância do fluxo de informação e resolvi a tarefa sozinho.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Houve confusão em um trabalho em grupo. Eu preferi deixar que o líder do projeto mediasse a situação e segui as novas orientações.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "textoNPC": "Como você constrói relacionamentos de confiança com pessoas que têm personalidades completamente diferentes da sua?",
+          "alternativas": [
+            {
+              "texto": "Busco pontos em comum na ética de trabalho, respeito a individualidade de cada um e foco na entrega mútua de resultados.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento me adaptar ao estilo da outra pessoa, mudando um pouco a minha postura para que ela se sinta mais confortável comigo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Mantenho uma postura puramente profissional e focada nas regras do ambiente, o que naturalmente gera previsibilidade e confiança.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Costumo ser muito prestativo e me coloco sempre à disposição para ajudar em qualquer tarefa, esperando reciprocidade.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "textoNPC": "Se você tiver que defender um ponto de vista que sabe que é impopular no grupo, como você faz isso?",
+          "alternativas": [
+            {
+              "texto": "Apresento argumentos fundamentados em fatos e riscos, deixando claro que meu foco é o sucesso do projeto e não uma disputa pessoal.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Apresento a ideia com cautela e, se notar muita resistência por parte da maioria, prefiro recuar para manter a harmonia do time.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Defendo meu posicionamento com vigor e insisto nos meus argumentos, pois tenho convicção nos meus critérios técnicos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento suavizar a proposta dizendo que é apenas uma sugestão alternativa e que o grupo pode descartar se achar muito difícil.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "textoNPC": "O que você faz para garantir que todas as pessoas de uma mesa foram ouvidas em uma tomada de decisão?",
+          "alternativas": [
+            {
+              "texto": "Eu costumo abrir espaço explicitamente no final, chamando pelo nome as pessoas que participaram menos da discussão.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu observo o grupo; se ninguém levantar a mão ou se manifestar contra, entendo que todos estão de acordo com o que foi decidido.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu estabeleço um tempo fixo de fala para cada integrante logo no início da reunião para manter a ordem e a objetividade.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu tento conversar com os mais tímidos após a reunião para checar se eles gostariam de acrescentar algo de forma privada.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "textoNPC": "Me conte sobre uma vez em que você precisou pedir desculpas no ambiente profissional ou acadêmico por um erro cometido.",
+          "alternativas": [
+            {
+              "texto": "Errei em um cálculo de projeto. Admiti o equívoco imediatamente para a equipe, pedi desculpas e apresentei a versão corrigida.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Pedi desculpas de forma geral para o grupo por um atraso, justificando que tive imprevistos pessoais fora do meu controle.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Enviei uma retificação formal por escrito corrigindo o erro técnico, deixando implícito o pedido de desculpas pelo transtorno.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Pedi desculpas reservadamente ao líder e me ofereci para fazer horas extras para compensar qualquer prejuízo gerado.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "textoNPC": "Como você lida com pessoas que são extremamente fechadas ou caladas em dinâmicas de grupo?",
+          "alternativas": [
+            {
+              "texto": "Faço perguntas direcionadas sobre tópicos que sei que elas dominam, dando um espaço seguro para que contribuam sem pressão.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Deixo as pessoas no tempo delas. Se elas preferem não falar, respeito a escolha para não gerar um desconforto ainda maior.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Atribuo tarefas claras e diretas para elas executarem, pois o foco na ação costuma resolver a falta de comunicação.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento integrá-las brincando ou fazendo comentários descontraídos para que elas percam a timidez perante o restante do grupo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "textoNPC": "Se você receber um elogio público pelo seu desempenho, como você costuma reagir?",
+          "alternativas": [
+            {
+              "texto": "Agradeço o reconhecimento e faço questão de compartilhar o mérito com os colegas que colaboraram com o resultado.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fico um pouco sem graça com a exposição, mudo de assunto rapidamente e agradeço de forma bem breve.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 1
+            },
+            {
+              "texto": "Agradeço e recebo como uma validação de que o meu método de trabalho e esforço individual estão no caminho certo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Digo que não fiz mais do que a minha obrigação e que o foco deve continuar nas próximas entregas pendentes.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "textoNPC": "Como você adapta o seu tom de voz e linguajar ao falar com um diretor versus falar com um colega de mesmo nível?",
+          "alternativas": [
+            {
+              "texto": "Mantenho o mesmo respeito com ambos, mas com a diretoria sou mais sintético e formal, enquanto com colegas uso um tom mais fluido.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Com a diretoria procuro falar o mínimo possível para evitar erros, deixando a informalidade apenas para os colegas próximos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Uso um tom técnico e corporativo com a liderança para demonstrar competência, mantendo uma postura mais descontraída com os pares.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento ser o mais natural possível com ambos, pois acredito que a autenticidade deve se sobrepor a hierarquias institucionais.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nome": "Trabalho em Equipe e Resolucao de Conflitos",
+      "perguntas": [
+        {
+          "id": 36,
+          "textoNPC": "Trabalhar em equipe é um desafio. Qual é o papel que você naturalmente assume quando entra em um novo grupo?",
+          "alternativas": [
+            {
+              "texto": "Costumo assumir o papel de articulador: gosto de entender as habilidades de cada um e ajudar a organizar as etapas do projeto.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu prefiro aguardar a divisão inicial feita pelo grupo e assumir a tarefa que sobrar ou que ninguém quiser fazer.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Naturalmente assumo a liderança e a centralização das decisões principais para garantir que o projeto não perca o foco.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu procuro ser o elemento de apoio, ajudando um pouco em cada área conforme os meus colegas forem sentindo necessidade.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "textoNPC": "Me conte sobre um conflito real que você teve com um colega de trabalho ou faculdade e como vocês resolveram.",
+          "alternativas": [
+            {
+              "texto": "Discordamos sobre a metodologia de um projeto. Chamei o colega em particular, ouvi os argumentos dele, apresentei os meus e chegamos a um consenso intermediário.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Houve um desentendimento sobre prazos. Para evitar um desgaste maior na equipe, preferi ceder e fazer a alteração que ele queria.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um colega não queria seguir o padrão estabelecido. Mostrei a ele as regras do projeto de forma direta e reforcei que precisávamos cumprir o combinado.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tivemos opiniões diferentes em uma reunião. Deixei o assunto esfriar por uns dias e depois voltei a conversar de forma mais descontraída.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "textoNPC": "Como você reage quando um membro do seu grupo não entrega a parte dele e sobrecarrega os outros?",
+          "alternativas": [
+            {
+              "texto": "Chamo a pessoa reservadamente para entender se houve algum problema técnico ou pessoal e busco repactuar o prazo antes de reportar a liderança.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Assumo a parte que ficou pendente e resolvo eu mesmo, pois o mais importante é garantir a entrega final do grupo no prazo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Cobro o integrante de forma incisiva e deixo claro o impacto negativo que a falta de compromisso dele está gerando para todo o time.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento conversar com o restante do grupo para redistribuirmos a tarefa dele entre nós de forma que ninguém fique muito prejudicado.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "textoNPC": "Se você discordar totalmente da estratégia que o seu líder ou professor escolheu, qual é a sua atitude?",
+          "alternativas": [
+            {
+              "texto": "Peço uma oportunidade para conversar em particular, apresento meus pontos de vista baseados em fatos e riscos, mas respeito a decisão final dele.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sigo a estratégia dele sem questionar, pois entendo que a responsabilidade final pelo resultado é da liderança e não minha.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Exponho minha discordância abertamente na reunião de equipe para que todos possam analisar os riscos do caminho escolhido.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento adaptar a minha parte do projeto de forma sutil para mitigar os erros que vejo na estratégia geral dele.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "textoNPC": "Descreva uma situação em que você teve que abrir mão da sua opinião pessoal pelo bem do resultado do grupo.",
+          "alternativas": [
+            {
+              "texto": "Em uma escolha de design, a maioria preferiu um caminho diferente do meu. Aceitei a decisão e me dediquei totalmente a fazer o plano deles dar certo.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Abro mão com frequência. Se percebo que a minha opinião vai gerar debates muito longos, prefiro concordar com a maioria para o projeto avançar.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Abri mão porque o prazo estava estourado e não haveria tempo para testar a minha proposta, embora ela fosse tecnicamente superior.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Concordei em seguir a ideia do grupo, mas propus um plano de contingência caso a escolha deles apresentasse problemas mais adiante.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "textoNPC": "Como você lida com colegas de equipe que são extremamente competitivos e tentam diminuir o trabalho dos outros?",
+          "alternativas": [
+            {
+              "texto": "Mantenho o foco na qualidade das minhas entregas e busco validar o trabalho de toda a equipe de forma pública, neutralizando o ambiente individualista.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Procuro ignorar os comentários e evito compartilhar minhas ideias com esse colega para não gerar atritos desnecessários.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Estabeleço limites claros e exijo respeito profissional de forma direta sempre que percebo alguma atitude depreciativa.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento entender as motivações dele e procuro elogiar as qualidades dele para desarmar essa postura competitiva.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "textoNPC": "O que você faz quando percebe que um colega de equipe está passando por um momento difícil e caindo de rendimento?",
+          "alternativas": [
+            {
+              "texto": "Ofereço apoio para ajudar nas tarefas mais urgentes dele e sinalizo que estou aberto para conversar caso ele precise de ajuda.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento absorver parte do trabalho dele em silêncio para que os gestores não percebam a queda de rendimento e ele não seja prejudicado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Converso com ele sobre a importância das entregas e sugiro que ele alinhe a situação com a liderança para acharem uma solução formal.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Procuro dar conselhos motivacionais e tento animar o colega durante os intervalos para ajudá-lo a recuperar o foco.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "textoNPC": "Me dê um exemplo de um projeto que você realizou que só deu certo por causa da colaboração mútua da equipe.",
+          "alternativas": [
+            {
+              "texto": "Um trabalho acadêmico onde dividimos as etapas por afinidade técnica, mas fazíamos reuniões semanais para revisar e integrar o conteúdo juntos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um projeto onde o líder dividiu as tarefas perfeitamente e cada um fez a sua parte isoladamente, juntando tudo no final sem ruídos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Uma entrega sob pressão onde assumi a revisão final de todas as partes para garantir que a linguagem ficasse padronizada e correta.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um desafio onde passamos várias noites discutindo ideias juntos até encontrarmos um caminho que agradasse a todo mundo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "textoNPC": "Se duas pessoas importantes do seu projeto brigarem feio e pararem de se falar, como você intervém?",
+          "alternativas": [
+            {
+              "texto": "Converso com cada uma individualmente, lembro-as do objetivo comum do projeto e proponho uma reunião neutra focada apenas nas entregas técnicas.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Evito me intrometer na vida pessoal deles e passo a atuar como ponte de informação, transmitindo os recados de um para o outro.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Lembro aos dois que o profissionalismo deve vir antes de problemas pessoais e exijo que as comunicações do projeto sejam mantidas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento organizar um momento informal ou descontraído para que eles possam fazer as pazes de forma natural.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "textoNPC": "Como você define a linha tênue entre ajudar um colega de equipe e fazer o trabalho por ele?",
+          "alternativas": [
+            {
+              "texto": "Ajudar é explicar o conceito, tirar dúvidas e dar direcionamento. Se eu assumir o teclado ou a execução direta, passei da linha.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu não vejo muita linha divisão; se o colega está com dificuldades e o prazo é curto, eu faço a tarefa por ele pelo bem do grupo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Defino pelo cronograma: ajudo apenas se as minhas próprias tarefas estiverem 100% concluídas e revisadas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Ajudar é fazer junto com a pessoa, dividindo a execução daquela tarefa específica até que ela aprenda a fazer sozinha.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "textoNPC": "Se você for encarregado de liderar um grupo cheio de pessoas mais experientes do que você, como conquistará o respeito delas?",
+          "alternativas": [
+            {
+              "texto": "Reconhecendo a senioridade delas, adotando uma postura de escuta ativa e focando em facilitar o trabalho delas, em vez de impor ordens.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Mostrando-me muito prestativo, aceitando as sugestões deles sem hesitar e deixando que eles tomem as decisões técnicas.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Demonstrando total segurança nas minhas decisões metodológicas e mostrando que fui escolhido para a liderança por critérios de gestão.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Buscando aprender tudo sobre o trabalho deles rapidamente para conseguir debater de igual para igual o mais rápido possível.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "textoNPC": "Descreva um momento em que você teve que mediar uma discussão onde os dois lados achavam que tinham razão.",
+          "alternativas": [
+            {
+              "texto": "Pedi para cada lado listar os prós e contras de suas propostas baseando-se em dados, tirando o foco da discussão da esfera emocional.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sugeriu que fizéssemos uma votação com o restante da equipe para que a maioria decidisse, evitando que eu precisasse escolher um lado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Analisei as duas propostas friamente e determinei qual caminho seguiríamos com base no menor impacto financeiro ou de tempo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Propus que dividíssemos o projeto, testando um pedaço de cada ideia para que ambos os lados se sentissem contemplados.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "textoNPC": "Como você lida com a diversidade de opiniões e culturas dentro de um ambiente de trabalho?",
+          "alternativas": [
+            {
+              "texto": "Enxergo como um ativo valioso. Diferentes perspectivas trazem soluções inovadoras que um grupo homogêneo não conseguiria enxergar.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Lido com respeito, procurando manter uma postura neutra e focando estritamente nas tarefas profissionais para evitar mal-entendidos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acho positivo, desde que todos sigam os mesmos processos e metodologias estabelecidos pela organização para não gerar desordem.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acho ótimo. Sempre tento aprender curiosidades sobre a vivência dos colegas para criar um ambiente mais amigável.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "textoNPC": "Se um colega levar o crédito por uma ideia inovadora que na verdade foi sua, o que você faz?",
+          "alternativas": [
+            {
+              "texto": "Procuro o colega em particular para entender o ocorrido e, nas próximas reuniões, busco me posicionar de forma mais ativa na apresentação das minhas ideias.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro não comentar nada para evitar um clima de desconfiança, mas passo a documentar tudo o que faço por e-mail a partir dali.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Intervenho na mesma hora ou na próxima reunião, complementando a fala dele com dados técnicos para deixar claro que o projeto nasceu do meu desenvolvimento.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Comento sobre a situação de forma sutil com o gestor ou com outros colegas para que as pessoas saibam quem realmente teve a ideia.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "textoNPC": "O que você considera imperdoável ou intolerável no comportamento de um parceiro de equipe?",
+          "alternativas": [
+            {
+              "texto": "A falta de ética profissional, como agir de má-fé para prejudicar intencionalmente um colega ou omitir informações críticas do projeto.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "A falta de compromisso com os prazos e a indiferença quando o restante do grupo se esforça para entregar o resultado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A insubordinação às diretrizes combinadas e a falta de respeito com os processos estruturados da equipe.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "O individualismo extremo e a incapacidade de ouvir ou aceitar críticas construtivas feitas pelo grupo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "textoNPC": "Como você estimula a motivação dos seus colegas quando o projeto parece estar fracassando?",
+          "alternativas": [
+            {
+              "texto": "Reúno a equipe para reavaliar os erros, mostro que ainda há caminhos viáveis e foco na celebração das pequenas vitórias que alcançamos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Mantenho o meu ritmo de trabalho inalterado e procuro passar otimismo através do meu próprio exemplo de dedicação.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Reforço as metas iniciais e cobro foco total nas tarefas pendentes, lembrando o grupo das consequências de não entregarmos o projeto.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento descontrair o ambiente e diminuir o peso da cobrança, dizendo que falhas acontecem e servem de experiência acadêmica.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "textoNPC": "Me conte sobre uma vez em que você teve que trabalhar com alguém de quem você pessoalmente não gostava.",
+          "alternativas": [
+            {
+              "texto": "Foquei estritamente no profissionalismo. Mantive uma comunicação clara, educada e descobri que as competências técnicas dele agregavam muito ao projeto.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Dividimos as tarefas de forma que eu precisasse interagir o mínimo possível com essa pessoa durante a execução do trabalho.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Deixei claro desde o início que nosso foco ali era técnico e limitei todas as nossas conversas aos canais oficiais e pautas do projeto.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tentei tolerar as atitudes dela e fiz o possível para manter um clima agradável, evitando qualquer tipo de debate ou confronto.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "textoNPC": "Se a equipe decidir seguir por um caminho que você avisou que daria errado, e realmente dá errado, o que você diz a eles?",
+          "alternativas": [
+            {
+              "texto": "Não adoto uma postura de julgamento. Foco em ajudar o grupo a analisar os novos dados e a encontrar uma solução rápida para corrigir a rota.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Não digo nada sobre o passado. Apenas me coloco à disposição para seguir a nova estratégia que o grupo decidir adotar.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Relembro os pontos que eu havia sinalizado originalmente para que a equipe entenda a importância de uma análise de riscos mais criteriosa no futuro.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Digo que o importante é aprendermos com o erro e tento confortar o grupo dizendo que qualquer um de nós poderia ter falhado.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "textoNPC": "Como você reage ao receber críticas sobre a forma como gerencia suas relações interpessoais?",
+          "alternativas": [
+            {
+              "texto": "Reflito sobre os pontos trazidos, busco feedbacks de outras pessoas próximas para validar a percepção e trabalho ativamente para ajustar minha postura.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Ouço com respeito e procuro me policiar para falar menos ou interagir de forma mais contida para evitar novas críticas.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Avalio se a crítica tem fundamento prático ou se é apenas uma questão de diferença de personalidade, mantendo minha postura se o trabalho não for afetado.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Agradeço o comentário e busco explicar as minhas intenções, deixando claro que nunca tive o objetivo de causar desconforto.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "textoNPC": "Para você, qual é a maior engrenagem que faz um time funcionar em perfeita harmonia?",
+          "alternativas": [
+            {
+              "texto": "A segurança psicológica: saber que todos podem opinar, errar e propor ideias sem medo de julgamentos ou retaliações.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "O respeito à hierarquia e a clareza nas atribuições de cada um, evitando que as funções se sobreponham.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "O alinhamento rígido com as metas e processos, onde o compromisso individual com a entrega garante o sucesso coletivo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "A empatia e a amizade entre os membros, gerando um clima leve onde as pessoas gostam de trabalhar juntas.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nome": "Dinamicas Situacionais e Resolucao de Problemas",
+      "perguntas": [
+        {
+          "id": 56,
+          "textoNPC": "Vamos para um caso prático: imagine que o sistema caiu, o prazo encerra em uma hora e o cliente está cobrando na linha. O que você faz primeiro?",
+          "alternativas": [
+            {
+              "texto": "Primeiro eu comunico o cliente de forma transparente sobre a instabilidade e dou uma estimativa realista, enquanto a equipe técnica isola o erro.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu tento resolver o problema técnico correndo sozinho e peço para algum colega segurar o cliente na linha para eu não perder tempo explicando.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Abro um chamado de máxima urgência com o suporte técnico e sigo rigorosamente o protocolo de contingência previsto para quedas de sistema.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Converso com o cliente com muita calma para tranquilizá-lo, prometendo que tudo estará resolvido dentro dos próximos minutos.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "textoNPC": "Se você receber uma meta que considera matematicamente impossível de ser batida no prazo estipulado, como reage?",
+          "alternativas": [
+            {
+              "texto": "Eu analiso os dados históricos, monto um cronograma com a capacidade real de entrega e apresento ao gestor para renegociarmos o escopo.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu aceito a meta e me dedico ao máximo trabalhando horas extras, mesmo sabendo que a chance de não entregarmos tudo é muito alta.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Demonstro tecnicamente por que os números estão errados e exijo que a meta seja revisada com base em critérios realistas de mercado.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu começo a executar as tarefas prioritárias e vou reportando os atrasos aos poucos, esperando que o prazo seja estendido naturalmente.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "textoNPC": "Imagine que você cometeu um erro grave em um relatório que já foi enviado para a diretoria. Qual é o seu plano de ação imediato?",
+          "alternativas": [
+            {
+              "texto": "Identifico a correção exata, aviso meu gestor imediato sobre o ocorrido e envio a versão retificada com uma breve nota explicativa.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Espero para ver se a diretoria vai notar a inconsistência. Se ninguém comentar nada, corrijo internamente nos próximos arquivos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Envio um e-mail formal de retratação cancelando o documento anterior e anexo o novo relatório com os dados auditados sob minha revisão.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento falar com a secretária ou com alguém do suporte para tentar substituir o arquivo ou apagar a mensagem antes que seja lida.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "textoNPC": "Você está com o dia totalmente atolado de tarefas e seu chefe te pede para assumir um projeto extra urgente. Como você responde?",
+          "alternativas": [
+            {
+              "texto": "Mostro a ele a minha lista atualizada de prioridades e pergunto qual daquelas tarefas eu devo pausar ou repassar para absorver o novo projeto.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Aceito o pedido prontamente para demonstrar proatividade e tento me desdobrar para fazer tudo, mesmo correndo o risco de atrasar algo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Explico que minha agenda do dia está saturada e que incluir uma nova demanda comprometerá a qualidade técnica das entregas atuais.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Digo que vou dar uma olhada e encaixar o projeto assim que abrir uma brecha entre as minhas atividades planejadas.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "textoNPC": "Se o orçamento de um projeto importante for cortado pela metade na véspera do lançamento, como você lida com a situação?",
+          "alternativas": [
+            {
+              "texto": "Reúno a equipe para mapear o essencial para o funcionamento mínimo do projeto e propomos uma entrega em fases (MVP) com os recursos disponíveis.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento manter o escopo original fazendo cortes drásticos em fornecedores e ferramentas, torcendo para que a qualidade final não seja muito afetada.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Refaço a matriz de custos imediatamente e emito um relatório cancelando as funcionalidades que se tornaram inviáveis com o novo orçamento.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Converso com a liderança para tentar adiar o lançamento, justificando que o corte repentino inviabiliza a proposta aprovada.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "textoNPC": "Imagine que um colega apagou sem querer o arquivo final do trabalho de vocês. O prazo é amanhã cedo. Como você gerencia essa crise?",
+          "alternativas": [
+            {
+              "texto": "Mantenho a calma, procuro por backups automáticos ou versões antigas no e-mail e divido o que faltar reconstruir com o colega durante a noite.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fico bastante chateado, mas assumo a liderança para refazer a minha parte e peço para ele correr com a dele para tentarmos entregar a tempo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Aponto que faltou cuidado básico com o versionamento e foco em aplicar o procedimento técnico de recuperação de dados do sistema.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Entro em contato com o professor ou gestor explicando o imprevisto técnico e solicito formalmente mais 24 horas de prazo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "textoNPC": "Como você lida com a imprevisibilidade? Me conte sobre um dia em que tudo deu errado na sua rotina e como você terminou o dia.",
+          "alternativas": [
+            {
+              "texto": "Lido revendo prioridades. Em um dia caótico, parei por 10 minutos, listei o que era crítico, resolvi as urgências e terminei o dia com o essencial entregue.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fico tenso na hora, mas sigo executando o que aparece pela frente. Terminei o dia exausto, tendo feito muitas coisas, mas com a sensação de pendência.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro rotinas estruturadas, mas quando tudo dá errado, sigo estritamente a ordem de chegada dos problemas até reestabelecer o controle dos processos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Lido tentando manter o bom humor. Foquei em ajudar meus colegas nas crises deles e deixei minhas tarefas burocráticas para o dia seguinte.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "textoNPC": "Se você tiver que tomar uma decisão crucial para o projeto, mas não tiver todos os dados necessários em mãos, o que faz?",
+          "alternativas": [
+            {
+              "texto": "Avalio os riscos dos cenários possíveis com os dados que tenho, tomo a decisão mais segura e crio um plano de monitoramento imediato.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro postergar a decisão o máximo possível até conseguir falar com algum especialista ou obter mais informações concretas.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Decido com base na metodologia padrão da empresa e nos precedentes técnicos de projetos anteriores semelhantes.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sigo a minha intuição profissional sobre o que costuma funcionar melhor nesses casos e dou o direcionamento para o time.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "textoNPC": "Imagine que o cliente mudou o escopo do projeto inteiramente no meio do caminho. Como você reorienta suas prioridades?",
+          "alternativas": [
+            {
+              "texto": "Interrompo o desenvolvimento atual, analiso os novos requisitos com a equipe e montamos um novo plano de ação e cronograma para aprovação.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento absorver as mudanças aos poucos dentro da estrutura que já tínhamos montado, para não perder o trabalho que já foi feito.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Formalizo o encerramento do escopo antigo por escrito e abro uma nova ordem de serviço com os termos contratuais atualizados.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Converso com o cliente para entender os motivos da mudança e tento convencê-lo a manter pelo menos a base do projeto original.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "textoNPC": "Você prefere ter regras claras e um passo a passo detalhado para seguir ou prefere ter liberdade para resolver os problemas do seu jeito?",
+          "alternativas": [
+            {
+              "texto": "Gosto de ter objetivos e regras claras como diretrizes, mas valorizo a autonomia para encontrar o melhor caminho de resolução.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro ter um passo a passo detalhado e processos bem estruturados, pois sinto que isso traz mais segurança e previsibilidade na entrega.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Prefiro total liberdade de atuação. Acredito que padrões excessivos engessam a inovação e atrasam as soluções técnicas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Depende muito do dia. Em tarefas complexas prefiro regras, em tarefas criativas prefiro autonomia total.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 66,
+          "textoNPC": "Me conte sobre uma situação em que você propôs uma solução criativa e fora da caixa para resolver um problema antigo.",
+          "alternativas": [
+            {
+              "texto": "Automatizei um processo de coleta de dados que antes era manual, reduzindo o tempo de entrega da equipe e eliminando erros de digitação.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sugeriu mudarmos a disposição física da equipe na sala de estudos para melhorar o fluxo de conversa e a integração entre nós.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Propus a adoção de um novo framework de desenvolvimento técnico que padronizou a documentação e agilizou as revisões do projeto.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Organizei uma sessão de brainstorm descontraída com lanches para que o grupo pudesse dar ideias livres sobre o problema.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 67,
+          "textoNPC": "Como você mantém o foco e a calma quando há várias pessoas cobrando respostas de você ao mesmo tempo?",
+          "alternativas": [
+            {
+              "texto": "Organizo as demandas visualmente por urgência, respondo a todos sinalizando que recebi o pedido e dou uma previsão de retorno individual.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento responder a todos rapidamente por mensagens curtas para diminuir a pressão das cobranças, mesmo que precise detalhar depois.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Isolo-me das interrupções externas para conseguir concluir a tarefa principal antes de começar a responder aos questionamentos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Peço ajuda para um colega ou para o gestor intermediar as cobranças enquanto me concentro na execução técnica.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "textoNPC": "Se você perceber um gargalo ou um erro no trabalho de outro departamento que afeta o seu, como você aborda o responsável?",
+          "alternativas": [
+            {
+              "texto": "Abordo o colega mostrando como aquele ponto específico impacta o fluxo final e me coloco à disposição para ajudá-lo a ajustar o processo.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Espero mais um pouco para ver se o erro é recorrente e, caso continue afetando minhas entregas, reporto formalmente ao meu gestor.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Envio uma notificação formal pontuando a inconformidade técnica em relação ao procedimento padrão estabelecido entre as áreas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento dar um jeito ou contornar o erro na minha própria etapa para não precisar chamar a atenção do colega de outro setor.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "textoNPC": "Imagine que você recebeu duas ordens diretamente conflitantes de dois gestores diferentes. Como você desata esse nó?",
+          "alternativas": [
+            {
+              "texto": "Reúno os dois gestores em um mesmo alinhamento ou e-mail, apresento o conflito das instruções e peço que definam a prioridade juntos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sigo a instrução do gestor que tem o cargo mais alto ou daquele que possui maior autoridade direta sobre o meu projeto.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Analiso qual das duas ordens faz mais sentido técnico e traz menor risco para o resultado prático do processo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento atender parcialmente a ambos os pedidos, adaptando a execução para não desagradar nenhum dos dois lados.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 70,
+          "textoNPC": "O que você faz quando uma estratégia que você planejou meticulosamente falha logo nos primeiros minutos de execução?",
+          "alternativas": [
+            {
+              "texto": "Aciono imediatamente o plano de contingência que havia mapeado e reúno dados sobre o motivo da falha para ajustarmos a rota.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Mantenho a execução por mais um tempo para ter certeza de que é uma falha definitiva e não apenas uma oscilação inicial.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Interrompo o processo na mesma hora, analiso rigorosamente qual variável técnica falhou e refaço o planejamento do zero.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Peço um feedback rápido para a equipe para entender a percepção deles sobre o que deu errado e decidirmos juntos o que fazer.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "textoNPC": "Como você gerencia o seu nível de estresse crônico para que ele não afete a qualidade das suas interações diárias?",
+          "alternativas": [
+            {
+              "texto": "Separo rigidamente os momentos de foco profissional dos períodos de descanso, pratico atividades físicas e uso técnicas de organização.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Procuro guardar as frustrações para mim mesmo durante o expediente e evito conversas longas em dias que estou muito sobrecarregado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Foco puramente na execução técnica das tarefas, pois manter a mente ocupada com processos lógicos reduz minha ansiedade profissional.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento desabafar com colegas mais próximos durante as pausas para aliviar o peso da rotina e manter o ambiente mais leve.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "textoNPC": "Se você descobrir que um procedimento padrão da empresa é ineficiente, você o segue mesmo assim ou tenta mudá-lo?",
+          "alternativas": [
+            {
+              "texto": "Sigo o protocolo atual para garantir a conformidade, mas structures uma proposta de melhoria fundamentada em dados para apresentar à liderança.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sigo o procedimento conforme foi estabelecido, pois entendo que regras corporativas existem por motivos organizacionais mais amplos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Aplico uma alteração técnica pontual na minha execução para otimizar o tempo e, se der certo, demonstro o resultado depois.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Comento com a equipe sobre a ineficiência do processo e vejo se os outros colegas topam mudar a forma de fazer em conjunto.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "textoNPC": "Me descreva um momento de extrema pressão acadêmica ou profissional onde você pensou em desistir, mas continuou.",
+          "alternativas": [
+            {
+              "texto": "Foi na entrega de um grande projeto com prazos apertados. Dividi o problema em metas diárias menores, foquei na disciplina e concluí com sucesso.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Aconteceu durante uma época de acúmulo de matérias. Mantive a cabeça baixa, aceitei o desgaste e segui em frente até o período crítico passar.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Foi em um desenvolvimento complexo cheio de bugs. Foquei na análise lógica e técnica dos erros de forma isolada até estabilizar o sistema.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Houve um momento difícil em equipe. Apoiei-me no suporte emocional dos meus colegas e amigos para recuperar a motivação e finalizar.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "textoNPC": "Imagine que você é o único que sabe resolver um problema urgente, mas você já está no seu horário de ir embora e tem um compromisso pessoal importante. O que faz?",
+          "alternativas": [
+            {
+              "texto": "Avalio o real impacto do problema: se for catastrófico, dedico 15 minutos para direcionar um colega ou documentar a solução rápida antes de sair.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Desmarço ou atraso meu compromisso pessoal para resolver a pendência por completo, pois prezo pela responsabilidade com a entrega.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Explico que estou no meu horário limite, registro o incidente no sistema de chamados técnico e priorizo a resolução logo no primeiro horário de amanhã.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento resolver o problema remotamente pelo celular ou notebook enquanto me desloco para o meu compromisso pessoal.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "textoNPC": "Como você avalia os riscos antes de tomar uma atitude ousada em um projeto?",
+          "alternativas": [
+            {
+              "texto": "Mapeio o pior cenário possível caso a ideia falhe e me certifico de que temos um plano de mitigação viável antes de avançar.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Costumo pedir a validação do gestor ou de colegas mais experientes para garantir que a ousadia seja respaldada pelo grupo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Analiso puramente a relação de custo-benefício técnico e dados estatísticos de desempenho para embasar a decisão friamente.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Avalio pelo nível de urgência do projeto; se a abordagem tradicional estiver falhando, vale a pena arriscar caminhos novos.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "nome": "Autoconhecimento e Inteligencia Emocional",
+      "perguntas": [
+        {
+          "id": 76,
+          "textoNPC": "Olhando para sua trajetória, qual você considera que é o seu maior ponto de desenvolvimento comportamental atualmente?",
+          "alternativas": [
+            {
+              "texto": "Tenho trabalhado a minha ansiedade em relação a prazos longos, aprendendo a quebrar projetos em metas diárias para focar no presente.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acho que preciso aprender a dizer não com mais frequência, pois às vezes absorvo muitas tarefas dos outros e fico sobrecarregado.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Meu maior desafio é aceitar ritmos de trabalho mais lentos que o meu. Estou exercitando a paciência com processos de terceiros.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acredito que sou um pouco perfeccionista e acabo gastando tempo demais revisando detalhes que já estavam bons.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "textoNPC": "O que mais te desmotiva ou drena a sua energia em um ambiente de convivência coletiva?",
+          "alternativas": [
+            {
+              "texto": "A falta de clareza nos objetivos. Ambientes onde as prioridades mudam a cada hora sem justificativa me deixam confuso.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Climas organizacionais muito competitivos ou rudes, onde as pessoas não se ajudam nas dificuldades do dia a dia.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A falta de pontualidade e o descumprimento de prazos combinados por puro descaso de integrantes do grupo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Reuniões excessivamente longas que debatem o mesmo assunto várias vezes sem chegar a uma tomada de decisão prática.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "textoNPC": "Se você pudesse escolher uma única competência socioemocional para dominar perfeitamente amanhã, qual seria e por quê?",
+          "alternativas": [
+            {
+              "texto": "A flexibilidade cognitiva, para conseguir me adaptar a mudanças bruscas de cenários com ainda mais rapidez e menos desgaste.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "A inteligência emocional em momentos de crise, para garantir que eu consiga acolher a equipe sem absorver o estresse.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A capacidade de negociação e persuasão de alto nível, para conseguir alinhar interesses conflitantes de forma mais cirúrgica.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "A comunicação assertiva contínua, para reduzir a zero qualquer possibilidade de mal-entendido nos meus projetos.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "textoNPC": "Como você lida com a frustração quando se dedica muito a algo e o resultado final fica abaixo do esperado?",
+          "alternativas": [
+            {
+              "texto": "Eu acolho a frustração no primeiro momento, mas logo em seguida analiso o processo de forma lógica para isolar onde falhamos e ajustar.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fico bastante chateado e procuro refletir se eu poderia ter me esforçado mais ou feito algo diferente para salvar a entrega.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu foco no fato de que segui todos os procedimentos corretos. Se o resultado falhou, busco entender quais variáveis externas afetaram o plano.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Entendo que falhas fazem parte. Tento não remoer muito o ocorrido e direciono meu foco imediatamente para o próximo projeto da fila.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "textoNPC": "Quem é a sua maior referência de postura profissional e quais características dessa pessoa você tenta espelhar?",
+          "alternativas": [
+            {
+              "texto": "Um antigo orientador que mantinha a calma absoluta em crises e conseguia ouvir genuinamente todas as opiniões antes de decidir.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um colega que era extremamente prestativo e dedicado, sempre disposto a ajudar quem estava com tarefas atrasadas.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Um gestor muito técnico e disciplinado, que tinha um nível de organização impecável com processos e metas.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Profissionais que conseguem equilibrar um alto nível de entrega com um excelente bom humor e leveza no dia a dia.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "textoNPC": "O que te tira do sério no ambiente de trabalho ou de estudos? Como você se controla nessas horas?",
+          "alternativas": [
+            {
+              "texto": "A desonestidade intelectual ou a má-fé. Quando sinto isso, faço uma pausa, respiro fundo e limito minha interação ao campo estritamente profissional.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "A falta de empatia de algumas pessoas com quem está aprendendo. Controlo-me focando em fazer a minha parte e ajudar quem precisa.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A falta de compromisso com regras que foram previamente combinadas por todos. Controlo-me cobrando o processo de forma direta.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Desorganização generalizada. Controlo-me tentando criar planilhas ou sugerir ferramentas para estruturar a bagunça dos outros.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "textoNPC": "Me conte sobre uma falha ou erro do qual você se orgulha de ter cometido por causa do aprendizado que ele trouxe.",
+          "alternativas": [
+            {
+              "texto": "No início da faculdade, tentei gerenciar um projeto sozinho e atrasei. O erro me ensinou a importância vital de delegar e confiar na equipe.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Errei ao aceitar uma demanda curta demais por medo de desagradar. Aprendi a negociar prazos de forma mais realista e profissional.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Entreguei um código sem fazer todos os testes necessários e ele quebrou. Aprendi a ser rigoroso com meus próprios protocolos de revisão.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Apresentei uma ideia de forma muito rápida e ninguém comprou. Aprendi que a forma de estruturar e vender a ideia importa tanto quanto o conteúdo técnico.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "textoNPC": "Como você define o equilíbrio ideal entre sua vida profissional e suas ambições pessoais?",
+          "alternativas": [
+            {
+              "texto": "Defino por presença: quando estou trabalhando, foco total na entrega; quando estou no meu tempo pessoal, desconecto para recarregar.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Para mim, o equilíbrio é saber que a vida profissional serve para sustentar meus objetivos pessoais e o bem-estar de quem está comigo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Equilíbrio é gerenciar o tempo com metas. Se organizo minha rotina técnica com eficiência, sobra tempo exato para minhas ambições pessoais.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Acho que as duas coisas se misturam de forma saudável quando trabalhamos com o que gostamos, então não sinto tanto essa divisão.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "textoNPC": "O que brilha os seus olhos em um ambiente profissional? O que te faz querer dar o seu melhor todos os dias?",
+          "alternativas": [
+            {
+              "texto": "A oportunidade de resolver problemas complexos ao lado de uma equipe madura e focada no crescimento.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sentir que o meu trabalho é útil para as pessoas e que estou inserido em um ambiente acolhedor e colaborativo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A clareza de perspectivas de crescimento baseadas em meritocracia e a autonomia para aplicar melhorias técnicas nos processos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "A dinâmica de aprendizado contínuo, onde cada dia traz um desafio diferente que me força a estudar e evoluir.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "textoNPC": "Como você reage quando é colocado para fazer uma tarefa repetitiva e monótona que não desafia suas habilidades?",
+          "alternativas": [
+            {
+              "texto": "Executo com o mesmo rigor técnico e aproveito o padrão repetitivo para tentar criar automações ou otimizações que poupem tempo no futuro.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Faço a tarefa de forma focada para terminar o quanto antes e me colocar à disposição para ajudar em projetos mais dinâmicos.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sigo o procedimento à risca e encaro essa atividade como uma etapa burocrática necessária para a segurança do processo geral.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento alternar essa tarefa com outras atividades mais criativas ao longo do dia para não perder o rendimento ou o foco.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "textoNPC": "Se eu perguntasse para o seu último grupo de trabalho qual é o seu pior defeito, o que eles responderiam?",
+          "alternativas": [
+            {
+              "texto": "Eles diriam que eu sou um pouco impaciente com discussões circulares e que tento puxar o grupo para a tomada de decisão rápido demais.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Responderiam que às vezes sou muito calado e reservado, o que faz com que precisem me perguntar diretamente para saber o que estou pensando.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Diriam que sou excessivamente exigente com a padronização e os prazos das entregas, cobrando o grupo com muita frequência.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Provavelmente diriam que eu mudo o escopo das minhas próprias ideias no meio do caminho tentando achar soluções criativas demais.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "textoNPC": "Como você lida com a autocrítica excessiva? Você costuma ser muito duro consigo mesmo quando falha?",
+          "alternativas": [
+            {
+              "texto": "Costumava ser. Hoje tento tratar meus erros como dados: em vez de me culpar emocionalmente, analiso o que falhou e corrijo o comportamento.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sou bastante duro comigo mesmo sim. Sinto um peso grande quando falho porque não gosto de frustrar as expectativas do grupo.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sou rigoroso sim, pois acredito que manter um alto padrão de exigência individual é o que garante a evolução técnica constante.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento balancear. Avalio a gravidade do erro; se foi algo leve, procuro não esquentar a cabeça e sigo em frente sem neuras.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "textoNPC": "Me descreva um objetivo pessoal que você traçou para si mesmo e conseguiu alcançar usando pura disciplina.",
+          "alternativas": [
+            {
+              "texto": "A aprendizagem de uma nova biblioteca técnica complexa. Estabeleci o compromisso de estudar uma hora todas as noites, sem exceção, por três meses.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "A melhoria da minha rotina de saúde. Montei um cronograma rígido de exercícios matinais para conseguir ter mais energia ao longo do dia.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "A organização das minhas finanças. Tracei uma meta rígida de economia mensal e segui o orçamento de forma matemática por um ano.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "A conclusão de um projeto acadêmico difícil. Abri mão de momentos de lazer nos fins de semana para garantir que a entrega ficasse impecável.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "textoNPC": "Como você se adapta quando é forçado a sair da sua zona de conforto e assumir responsabilidades totalmente novas?",
+          "alternativas": [
+            {
+              "texto": "Mapeio rapidamente quais são os novos conhecimentos necessários, peço ajuda ou direcionamento inicial e encaro como um acelerador de carreira.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Fico um pouco apreensivo no início, mas aceito o desafio e me dedico o dobro para compensar a falta de experiência na nova função.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Busco os manuais, relatórios e históricos do processo para entender a lógica técnica da nova tarefa e começar a executar com segurança.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tento conversar com as pessoas que já faziam aquilo antes para pegar dicas práticas e encurtar o meu tempo de aprendizado.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "textoNPC": "Se tudo der errado na entrevista hoje, qual lição você vai tirar dessa experiência para o seu próximo processo seletivo?",
+          "alternativas": [
+            {
+              "texto": "Vou avaliar quais perguntas me geraram mais hesitação e usar isso como diagnóstico para estudar e estruturar melhor a minha comunicação.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Entenderei que talvez meu perfil atual não fosse o que a vaga precisava no momento, e ficarei feliz por ter treinado minha postura sob pressão.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Analisarei de forma objetiva se consegui transmitir com clareza todo o meu potencial técnico ou se falhei na síntese das respostas.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Levarei essa conversa como um ótimo exercício prático de oratória e autoconhecimento, o que diminui o meu nervosismo para as próximas.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "nome": "Encerramento e Consideracoes Finais",
+      "perguntas": [
+        {
+          "id": 91,
+          "textoNPC": "Muito obrigado por compartilhar tudo isso comigo. Estamos chegando ao fim das nossas perguntas comportamentais.",
+          "alternativas": [
+            {
+              "texto": "Eu que agradeço a oportunidade! Foi uma conversa excelente para alinhar expectativas.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Imagina, eu que agradeço o espaço e a paciência para ouvir minha trajetória.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Perfeito. Fico no aguardo dos próximos passos contratuais do processo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Que ótimo! Passou bem rápido, o papo estava muito leve e agradável.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "textoNPC": "Gostei muito de conhecer mais sobre a sua forma de pensar e resolver problemas. Suas respostas foram muito esclarecedoras.",
+          "alternativas": [
+            {
+              "texto": "Fico feliz em ouvir isso. Busco sempre alinhar raciocínio lógico com foco em resultados.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Agradeço o feedback. Fiquei um pouco nervoso, mas tentei ser o mais sincero possível.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Excelente. Minhas respostas refletem exatamente a aplicação prática dos meus métodos técnicos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Muito obrigado! Adoro debater esses cenários e pensar em soluções fora da caixa.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "textoNPC": "Anotei pontos muito interessantes sobre o seu perfil. O nosso roteiro principal de avaliação está concluído.",
+          "alternativas": [
+            {
+              "texto": "Excelente. Espero que esses pontos demonstrem como posso agregar valor ao time.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Certo, muito obrigado. Fico feliz que tenha conseguido anotar tudo direitinho.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Ótimo. Acredito que a estrutura do roteiro permitiu uma avaliação bem pragmática.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Que bom! Se precisar que eu detalhe ou estenda mais algum ponto, estou à disposição.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 94,
+          "textoNPC": "Perfeito. Com isso, fechamos a nossa rodada de situações práticas e análise de soft skills.",
+          "alternativas": [
+            {
+              "texto": "Muito bom. Considero essa análise fundamental para entender a dinâmica de trabalho.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Entendido. Espero ter correspondido ao perfil que vocês buscam para a vaga.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Certo. Os cenários trazidos foram muito bem estruturados com a realidade da área.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Maravilha! Foi uma experiência muito rica passar por todas essas situações com você.",
+              "assertivo": 0,
+              "passivo": 1,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "textoNPC": "Agradeço sinceramente pela sua transparência e pela energia que você trouxe para a nossa conversa hoje.",
+          "alternativas": [
+            {
+              "texto": "A reciprocidade é verdadeira. O profissionalismo da condução me deixou muito à vontade.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado de coração. Tentei dar o meu melhor mesmo com a ansiedade do momento.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Agradeço o reconhecimento. A transparência é a base de qualquer entrega profissional.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu que agradeço! A energia do ambiente de vocês é contagiante e muito motivadora.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "textoNPC": "Bom, passamos por todas as etapas planejadas para este nosso encontro.",
+          "alternativas": [
+            {
+              "texto": "Perfeito. Cumprimos o objetivo de forma muito clara e direta.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Sim, conseguimos passar por tudo. Agradeço pela condução tranquila.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Excelente. O cumprimento do cronograma planejado demonstra a organização do processo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Verdade! Nem vi o tempo passar de tão dinâmico que foi o nosso encontro.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "textoNPC": "Antes de encerrarmos por completo, abro o espaço para você: tem alguma dúvida sobre o nosso processo seletivo?",
+          "alternativas": [
+            {
+              "texto": "Gostaria de entender quais serão os próximos desafios técnicos e a previsão de retorno.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "No momento não tenho dúvidas, você explicou tudo de forma muito acolhedora.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Gostaria de saber mais sobre as métricas de desempenho esperadas para o cargo no primeiro trimestre.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Tenho sim! Como é a rotina cultural de vocês e a integração do time no dia a dia?",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "textoNPC": "Foi um verdadeiro prazer conversar com você. Entraremos em contato com os feedbacks em breve.",
+          "alternativas": [
+            {
+              "texto": "O prazer foi todo meu. Aguardo o retorno para darmos os próximos passos.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Muito obrigado. Estarei aguardando o contato de vocês com bastante expectativa.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Agradeço o tempo dedicado. O feedback será muito útil para a melhoria dos meus processos.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Igualmente! Vou ficar na torcida e acompanhando as novidades do processo.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "textoNPC": "Desejo muito sucesso na sua caminhada profissional, independentemente do resultado final deste processo.",
+          "alternativas": [
+            {
+              "texto": "Muito obrigado! Desejo o mesmo para você e para o crescimento da organização.",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Agradeço o carinho e os votos de sucesso. Significa muito para mim.",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado. O resultado será consequência direta do alinhamento técnico do perfil.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Valeu demais! Que nós dois tenhamos muito sucesso nos nossos próximos projetos.",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "textoNPC": "Muito obrigado pelo seu tempo. Tenha um excelente dia e até a próxima oportunidade!",
+          "alternativas": [
+            {
+              "texto": "Obrigado pelo seu tempo também. Um excelente dia e até breve!",
+              "assertivo": 3,
+              "passivo": 0,
+              "rigido": 1,
+              "prolixo": 0
+            },
+            {
+              "texto": "Eu que agradeço tudo. Tenha um ótimo dia e se cuide!",
+              "assertivo": 0,
+              "passivo": 3,
+              "rigido": 0,
+              "prolixo": 0
+            },
+            {
+              "texto": "Obrigado. Tenha um bom dia de trabalho e até logo.",
+              "assertivo": 1,
+              "passivo": 0,
+              "rigido": 3,
+              "prolixo": 0
+            },
+            {
+              "texto": "Muito obrigado por tudo hoje! Um dia maravilhoso para você e até a próxima!",
+              "assertivo": 0,
+              "passivo": 0,
+              "rigido": 0,
+              "prolixo": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
